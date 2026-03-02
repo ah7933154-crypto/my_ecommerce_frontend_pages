@@ -110,7 +110,7 @@ const regions = [
   { name: "Germany", shop: "shopname.de", flag: "🇩🇪" },
 ];
 
-/* ── Reusable section title ── */
+/* ── Reusable section title */
 const SectionTitle = ({ title, subtitle }) => (
   <div className="mb-6">
     <h2 className="text-2xl font-black text-gray-800 tracking-tight">{title}</h2>
